@@ -1,0 +1,20 @@
+[
+  {
+    "id": "MAIL-01",
+    "from": "it-support@college.edu",
+    "reply_to": "it-support@college.edu",
+    "spf": "pass",
+    "subject": "Scheduled Lab Maintenance on Sunday",
+    "body": "The computer lab servers will restart at 2 PM Sunday. Please save your work.",
+    "links": ["https://portal.college.edu/notices"]
+  },
+  {
+    "id": "MAIL-02",
+    "from": "security@bank-alerts.com",
+    "reply_to": "verify@free-mail-drop.xyz",
+    "spf": "fail",
+    "subject": "URGENT: Account Suspended - Verify Password Immediately",
+    "body": "Click immediately to confirm your password and OTP within 24 hours or your account will be locked.",
+    "links": ["http://198.51.100.22/login-verify", "http://bank-alerts.verify-account.xyz/reset"]
+  }
+]
