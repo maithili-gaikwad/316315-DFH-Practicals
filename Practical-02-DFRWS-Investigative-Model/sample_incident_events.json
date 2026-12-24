@@ -1,0 +1,8 @@
+[
+  {"timestamp": "2026-12-20T02:11:04Z", "phase": "Identification", "source": "SIEM Alert", "actor": "unknown", "event": "Multiple failed SSH logins from 198.51.100.42", "severity": "HIGH"},
+  {"timestamp": "2026-12-20T02:14:22Z", "phase": "Identification", "source": "Auth Log", "actor": "backup_svc", "event": "Successful login from 198.51.100.42 outside maintenance window", "severity": "CRITICAL"},
+  {"timestamp": "2026-12-20T02:16:40Z", "phase": "Examination", "source": "File Audit", "actor": "backup_svc", "event": "Archived /srv/finance/payroll_2026.csv into /tmp/export.tar.gz", "severity": "CRITICAL"},
+  {"timestamp": "2026-12-20T02:18:05Z", "phase": "Analysis", "source": "Firewall Log", "actor": "backup_svc", "event": "Outbound transfer of 48 MB to 198.51.100.42 on port 443", "severity": "CRITICAL"},
+  {"timestamp": "2026-12-20T02:25:00Z", "phase": "Preservation", "source": "Responder", "actor": "forensics_lead", "event": "Isolated host from network and captured volatile memory + SHA-256 hashes", "severity": "INFO"},
+  {"timestamp": "2026-12-20T02:40:15Z", "phase": "Collection", "source": "Responder", "actor": "forensics_lead", "event": "Created bit-stream image of /dev/sda and logged chain of custody", "severity": "INFO"}
+]
