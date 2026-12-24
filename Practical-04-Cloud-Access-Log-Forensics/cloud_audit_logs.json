@@ -1,0 +1,9 @@
+[
+  {"timestamp": "2026-12-21T09:15:00Z", "user": "maithili@org.edu", "ip": "103.21.44.10", "country": "IN", "action": "FILE_VIEW", "resource": "project_plan.docx", "status": "SUCCESS"},
+  {"timestamp": "2026-12-21T10:05:12Z", "user": "rohan@org.edu", "ip": "103.21.44.22", "country": "IN", "action": "FILE_UPLOAD", "resource": "lab_marks.xlsx", "status": "SUCCESS"},
+  {"timestamp": "2026-12-21T10:12:30Z", "user": "rohan@org.edu", "ip": "185.220.101.5", "country": "DE", "action": "LOGIN", "status": "FAILED", "resource": "cloud_drive"},
+  {"timestamp": "2026-12-21T10:13:02Z", "user": "rohan@org.edu", "ip": "185.220.101.5", "country": "DE", "action": "LOGIN", "status": "SUCCESS", "resource": "cloud_drive"},
+  {"timestamp": "2026-12-21T10:14:10Z", "user": "rohan@org.edu", "ip": "185.220.101.5", "country": "DE", "action": "PERMISSION_CHANGE_PUBLIC", "resource": "student_records.csv", "status": "SUCCESS"},
+  {"timestamp": "2026-12-21T10:15:04Z", "user": "rohan@org.edu", "ip": "185.220.101.5", "country": "DE", "action": "BULK_DOWNLOAD", "resource": "student_records.csv", "status": "SUCCESS"},
+  {"timestamp": "2026-12-21T10:16:00Z", "user": "rohan@org.edu", "ip": "185.220.101.5", "country": "DE", "action": "DELETE_AUDIT_TRACE", "resource": "trash_bin", "status": "SUCCESS"}
+]
