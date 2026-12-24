@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.dd
+*.raw
+*.log
+carved_output/
+live_artifacts_report.txt
+evidence_sample.txt
+evidence_image.dd
+evidence_manifest.json
+case_evidence/
