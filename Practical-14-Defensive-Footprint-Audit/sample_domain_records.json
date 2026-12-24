@@ -1,0 +1,10 @@
+{
+  "domain": "example-college.edu",
+  "public_subdomains": ["www.example-college.edu", "mail.example-college.edu", "dev-staging.example-college.edu", "admin-test.example-college.edu"],
+  "dns_txt_records": [
+    "v=spf1 include:_spf.mailprovider.com ~all"
+  ],
+  "dmarc_record": "",
+  "public_emails_found": ["info@example-college.edu", "admin_backup@example-college.edu"],
+  "whois_privacy_enabled": false
+}
