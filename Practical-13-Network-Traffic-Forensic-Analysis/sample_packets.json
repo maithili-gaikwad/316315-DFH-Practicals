@@ -1,0 +1,8 @@
+[
+  {"no": 1, "time": "0.000", "src": "192.168.1.10", "dst": "192.168.1.50", "proto": "TCP", "flags": "SYN", "seq": 1000, "ack": 0, "info": "51234 -> 80 [SYN]"},
+  {"no": 2, "time": "0.002", "src": "192.168.1.50", "dst": "192.168.1.10", "proto": "TCP", "flags": "SYN,ACK", "seq": 5000, "ack": 1001, "info": "80 -> 51234 [SYN, ACK]"},
+  {"no": 3, "time": "0.003", "src": "192.168.1.10", "dst": "192.168.1.50", "proto": "TCP", "flags": "ACK", "seq": 1001, "ack": 5001, "info": "51234 -> 80 [ACK]"},
+  {"no": 4, "time": "0.015", "src": "192.168.1.10", "dst": "192.168.1.50", "proto": "HTTP", "flags": "PSH,ACK", "seq": 1001, "ack": 5001, "info": "GET /admin/login.html HTTP/1.1"},
+  {"no": 5, "time": "0.120", "src": "192.168.1.10", "dst": "192.168.1.60", "proto": "FTP", "flags": "PSH,ACK", "seq": 200, "ack": 150, "info": "USER test_account"},
+  {"no": 6, "time": "0.145", "src": "192.168.1.10", "dst": "192.168.1.60", "proto": "FTP", "flags": "PSH,ACK", "seq": 220, "ack": 175, "info": "PASS [REDACTED_CLEARTEXT_CREDENTIAL]"}
+]
